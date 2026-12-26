@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E88F2A,100:2B2825&height=200&section=header&text=Cake%20Factory%20by%20Chandrashekhar&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%" alt="Cake Factory by Chandrashekhar"/>
+<img src="./header.svg" width="100%" alt="🎂 Cake Factory by Chandra Shekhar Dhakad ✨"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=26&pause=900&color=E88F2A&center=true&vCenter=true&width=600&lines=A+Cake+Shop+Website;Responsive+with+Bootstrap+5;Menu+%7C+Chefs+%7C+Contact" alt="A cake shop website"/>
 
